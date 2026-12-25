@@ -6,17 +6,21 @@
 
 ## 预览
 
-| 默认主界面 · 浮景底舱 | 留白画廊布局 |
+| 浮景底舱 · 视频壁纸 | 留白画廊 · 图片壁纸 | 中心环表 · 图片壁纸 |
+| --- | --- | --- |
+| ![浮景底舱 · 视频壁纸](preview/01-dock-ocean-video.jpg) | ![留白画廊 · 图片壁纸](preview/02-gallery-night.jpg) | ![中心环表 · 图片壁纸](preview/03-radial-pink.jpg) |
+
+| 息屏时钟 · 视频壁纸 | 场景仪表 · 视频壁纸 | 右岸聚合 · 图片壁纸 |
+| --- | --- | --- |
+| ![息屏时钟 · 视频壁纸](preview/04-clock-ocean-video.jpg) | ![场景仪表 · 视频壁纸](preview/05-scene-nier-video.jpg) | ![右岸聚合 · 图片壁纸](preview/06-rail-lake.jpg) |
+
+| 面板设置 · 背景壁纸 | 面板设置 · 布局样式 |
 | --- | --- |
-| ![默认主界面 · 浮景底舱](preview-main.png) | ![留白画廊布局](preview-gallery.png) |
+| ![面板设置 · 背景壁纸](preview/07-panel-wallpaper.png) | ![面板设置 · 布局样式](preview/08-panel-layout.png) |
 
-| 面板设置 · 主题外观 | 面板设置 · 关于与打赏 |
-| --- | --- |
-| ![面板设置 · 主题外观](preview-theme.png) | ![面板设置 · 关于与打赏](preview-about.png) |
+<p><img src="preview/09-mobile-dock.jpg" width="720" alt="手机横屏效果"></p>
 
-<p><img src="preview-mobile.png" width="720" alt="手机横屏效果"></p>
-
-以上均为 v1.8.0 全新安装后的实际界面截图（默认壁纸为内置示例壁纸）。
+以上均为 v1.8.0 实际界面截图：壁纸为首次运行自带的示例壁纸（3 张图片 + 2 段视频），监控、天气、时间均为电脑实时数据。
 
 ## 下载
 
