@@ -20,17 +20,17 @@
 
 <p><img src="preview/09-mobile-dock.jpg" width="720" alt="手机横屏效果"></p>
 
-以上均为 v1.8.0 实际界面截图：壁纸为首次运行自带的示例壁纸（3 张图片 + 2 段视频），监控、天气、时间均为电脑实时数据。
+以上均为实际界面截图（默认外观与 v1.8.1 一致）：壁纸为首次运行自带的示例壁纸（3 张图片 + 2 段视频），监控、天气、时间均为电脑实时数据。
 
 ## 下载
 
-最新版本：**v1.8.0**（2026-12-25） → [前往 Releases 下载](https://github.com/qiquhao/PhoneDeck-Releases/releases/latest)
+最新版本：**v1.8.1**（2026-12-25） → [前往 Releases 下载](https://github.com/qiquhao/PhoneDeck-Releases/releases/latest)
 
 | 文件 | 大小 | 说明 |
 | --- | --- | --- |
 | `PhoneDeck.exe` | 21.2 MB | 主程序，单文件便携版，下载后双击即用，无需安装 |
 | `ffmpeg.zip` | 111.6 MB | 可选组件，视频壁纸兼容优化时使用，按需下载 |
-| `latest.json` | 1.2 KB | 自动更新清单，程序自动读取，**无需手动下载** |
+| `latest.json` | 1.4 KB | 自动更新清单，程序自动读取，**无需手动下载** |
 
 本仓库仅存放发行文件（程序与更新清单），不包含开发工程。
 
